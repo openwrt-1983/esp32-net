@@ -1,0 +1,19 @@
+# 编译与发布产物（固件 zip 走 Release，不进源码仓库）
+*.zip
+build/
+build_*/
+out/
+out_staging/
+dist/
+
+# 编辑器 / 系统
+*~
+.\#*
+*.orig
+*.rej
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# 字体生成源字体（单独下载，见说明）
+tools/NotoSansCJKsc-Light.otf
